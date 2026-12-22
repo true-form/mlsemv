@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "last_name": "Волков",
+    "first_name": "Артём",
+    "patronymic": "Сергеевич",
+    "birth_date": "12.04.2005",
+    "address": "ул. Мира, 3",
+    "phone": "89001112233",
+    "faculty": "ФИТ",
+    "course": 2,
+    "group": "ИТ-21",
+    "gpa": 4.8
+  },
+  {
+    "id": 2,
+    "last_name": "Зайцева",
+    "first_name": "Мария",
+    "patronymic": "Игоревна",
+    "birth_date": "01.09.2006",
+    "address": "пр. Победы, 17",
+    "phone": "89002223344",
+    "faculty": "ФИТ",
+    "course": 1,
+    "group": "ИТ-11",
+    "gpa": 5.0
+  },
+  {
+    "id": 3,
+    "last_name": "Морозов",
+    "first_name": "Илья",
+    "patronymic": "Андреевич",
+    "birth_date": "25.01.2004",
+    "address": "ул. Садовая, 8",
+    "phone": "89003334455",
+    "faculty": "ЭФ",
+    "course": 3,
+    "group": "ЭК-31",
+    "gpa": 3.7
+  },
+  {
+    "id": 4,
+    "last_name": "Соколова",
+    "first_name": "Анна",
+    "patronymic": "Петровна",
+    "birth_date": "30.11.2005",
+    "address": "ул. Лесная, 21",
+    "phone": "89004445566",
+    "faculty": "ФИТ",
+    "course": 2,
+    "group": "ИТ-21",
+    "gpa": 4.2
+  },
+  {
+    "id": 5,
+    "last_name": "Лебедев",
+    "first_name": "Никита",
+    "patronymic": "Олегович",
+    "birth_date": "17.06.2003",
+    "address": "ул. Гагарина, 5",
+    "phone": "89005556677",
+    "faculty": "ЭФ",
+    "course": 4,
+    "group": "ЭК-41",
+    "gpa": 4.6
+  },
+  {
+    "id": 6,
+    "last_name": "Новикова",
+    "first_name": "Дарья",
+    "patronymic": "Алексеевна",
+    "birth_date": "08.02.2006",
+    "address": "ул. Школьная, 2",
+    "phone": "89006667788",
+    "faculty": "ЭФ",
+    "course": 1,
+    "group": "ЭК-11",
+    "gpa": 4.0
+  },
+  {
+    "id": 7,
+    "last_name": "Ершов",
+    "first_name": "Максим",
+    "patronymic": "Денисович",
+    "birth_date": "19.07.2005",
+    "address": "ул. Полевая, 14",
+    "phone": "89007778899",
+    "faculty": "ФИТ",
+    "course": 2,
+    "group": "ИТ-21",
+    "gpa": 3.9
+  }
+]
